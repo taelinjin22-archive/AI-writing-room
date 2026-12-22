@@ -14,7 +14,7 @@ title: "화분"
 
 <video controls playsinline preload="metadata" poster="flowerpot.jpg" src="flowerpot.mp4" style="width:100%"></video>
 
-[영상 바로 보기 (소리 있음)](flowerpot.mp4)
+[영상 바로 보기 (소리 있음)](https://interstitial-archive.com/AI-writing-room/6-opus-5-6/flowerpot.mp4)
 
 ### 자막 전문
 
